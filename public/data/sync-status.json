@@ -1,17 +1,17 @@
 {
   "ok": true,
-  "lastRunAt": "2026-12-10T10:52:30.783Z",
-  "lastFullSyncAt": "2026-12-10T10:52:30.783Z",
+  "lastRunAt": "2026-12-11T03:25:40.152Z",
+  "lastFullSyncAt": "2026-12-11T03:25:40.152Z",
   "successful": 8,
   "total": 8,
   "sources": {
-    "xau-latest": "2026-12-10T10:52:30.783Z",
-    "xau-history": "2026-12-10T10:52:30.783Z",
-    "xau-intraday": "2026-12-10T10:52:30.783Z",
-    "sge-history": "2026-12-10T10:52:30.783Z",
-    "sge-intraday": "2026-12-10T10:52:30.783Z",
-    "brand-chowtaifook": "2026-12-10T10:52:30.783Z",
-    "brand-laofengxiang": "2026-12-10T10:52:30.783Z",
-    "brand-zhouliufu": "2026-12-10T10:52:30.783Z"
+    "xau-latest": "2026-12-11T03:25:40.152Z",
+    "xau-history": "2026-12-11T03:25:40.152Z",
+    "xau-intraday": "2026-12-11T03:25:40.152Z",
+    "sge-history": "2026-12-11T03:25:40.152Z",
+    "sge-intraday": "2026-12-11T03:25:40.152Z",
+    "brand-chowtaifook": "2026-12-11T03:25:40.152Z",
+    "brand-laofengxiang": "2026-12-11T03:25:40.152Z",
+    "brand-zhouliufu": "2026-12-11T03:25:40.152Z"
   }
 }
